@@ -1,5 +1,5 @@
 # CareerFactor
-<img src="foto.png" alt="Logo CareerFactor" width="300">
+<img src="img\foto.png" alt="Logo CareerFactor" width="300">
 
 Este proyecto analiza, a través de machine learning, un conjunto de datos de 10.000 estudiantes con el objetivo de identificar **qué variables influyen más en la obtención de empleo**.  
 Se aplicaron técnicas de **clustering** y análisis exploratorio.
